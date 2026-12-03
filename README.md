@@ -2,7 +2,7 @@
 
 **[→ Ver la filmoteca en línea](https://filmotecaclasica.com)**
 
-Un catálogo de más de 5.500 películas clásicas (1920–1979) disponibles gratuitamente en YouTube, verificadas desde Argentina.
+Un catálogo de más de 5.600 películas clásicas (1920–1979) disponibles gratuitamente en YouTube, verificadas desde Argentina.
 
 Hecha por [Sebastián De Toma](https://www.linkedin.com/in/juan-sebastian-de-toma/).
 
