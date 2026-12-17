@@ -70,9 +70,14 @@
   .leer-mas{font-size:11px;color:var(--amber);font-family:var(--sans)}
 
   /* ARTÍCULO */
-  .article-hero{width:100%;display:flex;flex-direction:column;align-items:center;padding:1.5rem 0 0}
-  .article-hero img{max-width:800px;width:100%;height:auto;display:block}
-  .article-hero-credito{font-size:10px;color:var(--text-faint);text-align:center;padding:4px 0 0;font-family:var(--sans);max-width:800px;width:100%}
+  @font-face{font-family:'Anton';font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/anton-latin-400-normal.woff2') format('woff2')}
+  .hero{width:calc(100% - 3rem);max-width:1100px;height:420px;margin:1.5rem auto 0;background:#16130F;display:flex;overflow:hidden}
+  .hero-txt{flex:1;min-width:0;padding:2.2rem 2.4rem;display:flex;flex-direction:column;justify-content:flex-end;gap:1rem}
+  .hero-cat{font-family:var(--sans);font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:#F2792E}
+  .hero-title{font-family:'Anton','Impact',sans-serif;font-weight:400;font-size:clamp(2rem,4.4vw,3.4rem);line-height:.98;letter-spacing:.005em;text-transform:uppercase;color:#F4EBD8;overflow-wrap:break-word}
+  .hero img{height:100%;width:auto;max-width:58%;object-fit:cover;object-position:center;display:block;flex-shrink:0}
+  .hero.sin-img{height:auto;min-height:260px}
+  .article-hero-credito{font-size:10px;color:var(--text-faint);text-align:right;padding:4px 0 0;font-family:var(--sans);max-width:1100px;width:calc(100% - 3rem);margin:0 auto}
   .article-hero-credito a{color:var(--text-faint)}
   .article-wrap{max-width:680px;margin:0 auto;padding:2rem 1.5rem 4rem}
   .article-cat{font-size:11px;color:var(--amber);text-transform:uppercase;letter-spacing:0.1em;font-family:var(--sans);margin-bottom:8px}
@@ -122,6 +127,11 @@
     .article-wrap,.blog-header,.cat-filter,.posts-list{padding-left:1rem;padding-right:1rem}
     .article-title{font-size:1.5rem}
     .post-img{width:90px}
+    .hero{width:calc(100% - 2rem);height:280px;margin-top:1rem}
+    .hero-txt{padding:1.2rem 1.1rem;gap:.6rem}
+    .hero-title{font-size:1.65rem}
+    .hero img{max-width:46%}
+    .article-hero-credito{width:calc(100% - 2rem)}
   }
 
 
@@ -165,11 +175,9 @@
     </div>
   </div>
 </nav>
-
+<header class="hero sin-img"><div class="hero-txt"><div class="hero-cat">Directores</div><h1 class="hero-title">Federico Fellini en el catálogo: siete películas de Luces de Varieté a Amarcord</h1></div></header>
 <div class="article-layout">
   <div class="article-main">
-    <div class="article-cat">Directores</div>
-    <h1 class="article-title">Federico Fellini en el catálogo: siete películas de Luces de Varieté a Amarcord</h1>
     <div class="article-meta">SDT · 17 de diciembre de 2026</div>
     <div class="article-body"><p>
 El catálogo de Filmoteca Clásica reúne siete películas de Federico Fellini, desde su debut como director en 1950 hasta <em>Amarcord</em>, de 1973. Cuatro pertenecen a la década del cincuenta, una a 1960 y dos a los años setenta. Faltan <em>Ocho y medio</em> y <em>Las noches de Cabiria</em>, pero están <em>La Strada</em>, <em>La dolce vita</em> y la película que le dio su último Oscar a la mejor película extranjera. La nota las recorre en orden cronológico.
